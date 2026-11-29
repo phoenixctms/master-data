@@ -326,6 +326,6 @@ MASS_MAIL_DB;massMail.textTemplate;STRING;;;;;;;;;massMail.textTemplate;EQ, NE, 
 MASS_MAIL_DB;massMail.probandTo;BOOLEAN;;;;;;;;;massMail.probandTo;EQ, NE
 MASS_MAIL_DB;massMail.physicianTo;BOOLEAN;;;;;;;;;massMail.physicianTo;EQ, NE
 MASS_MAIL_DB;massMail.useBeacon;BOOLEAN;;;;;;;;;massMail.useBeacon;EQ, NE
-MASS_MAIL_DB;massMail.phoneToEmailFormat;STRING;;;;;;;;;massMail.phoneToEmailFormat;IS_NULL, IS_NOT_NULL, EQ, NE, LIKE, ILIKE
+MASS_MAIL_DB;massMail.phoneToEmailFormat;STRING;;;;;;;;;massMail.phoneToEmailFormat;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
 MASS_MAIL_DB;massMail.recipients;LONG;;;;;;;;;massMail.recipients;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 MASS_MAIL_DB;massMail.recipients.proband.id;LONG;;;;;;;;PROBAND_DB;massMail.recipients.proband.id;EQ, NE
