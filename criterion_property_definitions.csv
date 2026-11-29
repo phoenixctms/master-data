@@ -329,3 +329,30 @@ MASS_MAIL_DB;massMail.useBeacon;BOOLEAN;;;;;;;;;massMail.useBeacon;EQ, NE
 MASS_MAIL_DB;massMail.phoneToEmailFormat;STRING;;;;;;;;;massMail.phoneToEmailFormat;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 MASS_MAIL_DB;massMail.recipients;LONG;;;;;;;;;massMail.recipients;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 MASS_MAIL_DB;massMail.recipients.proband.id;LONG;;;;;;;;PROBAND_DB;massMail.recipients.proband.id;EQ, NE
+MASS_MAIL_DB;massMail.description;STRING;;;;;;;;;massMail.description;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+MASS_MAIL_DB;massMail.storeMessages;BOOLEAN;;;;;;;;;massMail.storeMessages;EQ, NE
+MASS_MAIL_DB;massMail.html;BOOLEAN;;;;;;;;;massMail.html;EQ, NE
+MASS_MAIL_DB;massMail.lockAfterSending;BOOLEAN;;;;;;;;;massMail.lockAfterSending;EQ, NE
+MASS_MAIL_DB;massMail.trialTeamTo;BOOLEAN;;;;;;;;;massMail.trialTeamTo;EQ, NE
+MASS_MAIL_DB;massMail.subjectFormat;STRING;;;;;;;;;massMail.subjectFormat;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+MASS_MAIL_DB;massMail.replyToAddress;STRING;;;;;;;;;massMail.replyToAddress;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+MASS_MAIL_DB;massMail.otherTo;STRING;;;;;;;;;massMail.otherTo;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+MASS_MAIL_DB;massMail.cc;STRING;;;;;;;;;massMail.cc;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+MASS_MAIL_DB;massMail.bcc;STRING;;;;;;;;;massMail.bcc;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+MASS_MAIL_DB;massMail.ecrfs.id;LONG;ECRF;;getName;;completeEcrf;ctsms.Ecrf;;;massMail.ecrfs.id;EQ, NE
+MASS_MAIL_DB;massMail.ecrfStates.id;LONG;;;;;;;getFilterEcrfStatusTypes;;massMail.ecrfStates.id;EQ, NE
+MASS_MAIL_DB;massMail.recipients.sent;BOOLEAN;;;;;;;;;massMail.recipients.sent;EQ, NE
+MASS_MAIL_DB;massMail.recipients.cancelled;BOOLEAN;;;;;;;;;massMail.recipients.cancelled;EQ, NE
+MASS_MAIL_DB;massMail.recipients.timesProcessed;LONG;;;;;;;;;massMail.recipients.timesProcessed;EQ, NE, GT, GE, LT, LE
+MASS_MAIL_DB;massMail.recipients.processedTimestamp;TIMESTAMP;;;;;;;;;massMail.recipients.processedTimestamp;IS_NULL, EQ, NE, GT, GE, LT, LE
+MASS_MAIL_DB;massMail.recipients.processedTimestamp;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;massMail.recipients.processedTimestampByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
+MASS_MAIL_DB;massMail.recipients.errorMessage;STRING;;;;;;;;;massMail.recipients.errorMessage;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+MASS_MAIL_DB;massMail.recipients.read;BOOLEAN;;;;;;;;;massMail.recipients.read;EQ, NE
+MASS_MAIL_DB;massMail.recipients.readTimestamp;TIMESTAMP;;;;;;;;;massMail.recipients.readTimestamp;IS_NULL, EQ, NE, GT, GE, LT, LE
+MASS_MAIL_DB;massMail.recipients.readTimestamp;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;massMail.recipients.readTimestampByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
+MASS_MAIL_DB;massMail.recipients.unsubscribed;BOOLEAN;;;;;;;;;massMail.recipients.unsubscribed;EQ, NE
+MASS_MAIL_DB;massMail.recipients.unsubscribedTimestamp;TIMESTAMP;;;;;;;;;massMail.recipients.unsubscribedTimestamp;IS_NULL, EQ, NE, GT, GE, LT, LE
+MASS_MAIL_DB;massMail.recipients.unsubscribedTimestamp;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;massMail.recipients.unsubscribedTimestampByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
+MASS_MAIL_DB;massMail.recipients.confirmed;BOOLEAN;;;;;;;;;massMail.recipients.confirmed;EQ, NE
+MASS_MAIL_DB;massMail.recipients.confirmedTimestamp;TIMESTAMP;;;;;;;;;massMail.recipients.confirmedTimestamp;IS_NULL, EQ, NE, GT, GE, LT, LE
+MASS_MAIL_DB;massMail.recipients.confirmedTimestamp;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;massMail.recipients.confirmedTimestampByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
