@@ -93,6 +93,13 @@ COURSE_DB;course.lecturers;LONG;;;;;;;;;course.lecturers;IS_EMPTY, IS_NOT_EMPTY,
 COURSE_DB;course.modifiedTimestamp;TIMESTAMP;;;;;;;;;course.modifiedTimestamp;EQ, NE, GT, GE, LT, LE
 COURSE_DB;course.modifiedTimestamp;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;course.modifiedTimestampByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
 COURSE_DB;course.modifiedUser.id;LONG;;;;;;;;USER_DB;course.modifiedUser.id;EQ, NE
+COURSE_DB;course.start;DATE;;;;;;;;;course.start;IS_NULL, EQ, NE, GT, GE, LT, LE
+COURSE_DB;course.start;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;course.startByPeriod;IS_EQ_TODAY, IS_NE_TODAY, IS_GT_TODAY, IS_GE_TODAY, IS_LT_TODAY, IS_LE_TODAY, IS_GT_TODAY_PLUS_PERIOD, IS_GE_TODAY_PLUS_PERIOD, IS_EQ_TODAY_PLUS_PERIOD, IS_NE_TODAY_PLUS_PERIOD, IS_LT_TODAY_PLUS_PERIOD, IS_LE_TODAY_PLUS_PERIOD, IS_GT_TODAY_MINUS_PERIOD, IS_GE_TODAY_MINUS_PERIOD, IS_EQ_TODAY_MINUS_PERIOD, IS_NE_TODAY_MINUS_PERIOD, IS_LT_TODAY_MINUS_PERIOD, IS_LE_TODAY_MINUS_PERIOD
+COURSE_DB;course.description;STRING;;;;;;;;;course.description;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+COURSE_DB;course.maxNumberOfParticipants;LONG;;;;;;;;;course.maxNumberOfParticipants;IS_NULL, EQ, NE, GT, GE, LT, LE
+COURSE_DB;course.certificate;BOOLEAN;;;;;;;;;course.certificate;EQ, NE
+COURSE_DB;course.validityPeriodDays;LONG;;;;;;;;;course.validityPeriodDays;IS_NULL, EQ, NE, GT, GE, LT, LE
+COURSE_DB;course.institution.id;LONG;;;;;;;;STAFF_DB;course.institution.id;EQ, NE, IS_NULL
 TRIAL_DB;trial.id;LONG;;;;;;;;;trial.id;EQ, NE, TRUE
 TRIAL_DB;trial.department.id;LONG;Department;;getName;;completeDepartment;ctsms.Department;;;trial.department.id;EQ, NE, IS_EQ_CONTEXT_USER_DEPARTMENT_ID
 TRIAL_DB;trial.name;STRING;;;;;;;;;trial.name;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
@@ -126,6 +133,14 @@ TRIAL_DB;trial.courses;LONG;;;;;;;;;trial.courses;IS_EMPTY, IS_NOT_EMPTY, SIZE_E
 TRIAL_DB;trial.modifiedTimestamp;TIMESTAMP;;;;;;;;;trial.modifiedTimestamp;EQ, NE, GT, GE, LT, LE
 TRIAL_DB;trial.modifiedTimestamp;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;trial.modifiedTimestampByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
 TRIAL_DB;trial.modifiedUser.id;LONG;;;;;;;;USER_DB;trial.modifiedUser.id;EQ, NE
+TRIAL_DB;trial.title;STRING;;;;;;;;;trial.title;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+TRIAL_DB;trial.description;STRING;;;;;;;;;trial.description;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+TRIAL_DB;trial.randomizationLocked;BOOLEAN;;;;;;;;;trial.randomizationLocked;EQ, NE
+TRIAL_DB;trial.signupRandomize;BOOLEAN;;;;;;;;;trial.signupRandomize;EQ, NE
+TRIAL_DB;trial.ecrfValueInputEnabled;BOOLEAN;;;;;;;;;trial.ecrfValueInputEnabled;EQ, NE
+TRIAL_DB;trial.inquiryValueInputEnabled;BOOLEAN;;;;;;;;;trial.inquiryValueInputEnabled;EQ, NE
+TRIAL_DB;trial.blockingPeriod;STRING;VariablePeriod;;;;;;getFilterVariablePeriods;;trial.blockingPeriod;EQ, NE
+TRIAL_DB;trial.blockingPeriodDays;LONG;;;;;;;;;trial.blockingPeriodDays;IS_NULL, EQ, NE, GT, GE, LT, LE
 INPUT_FIELD_DB;inputField.id;LONG;;;;;;;;;inputField.id;EQ, NE, TRUE
 INPUT_FIELD_DB;inputField.nameL10nKey;STRING;;;;;;;;;inputField.nameL10nKey;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 INPUT_FIELD_DB;inputField.titleL10nKey;STRING;;;;;;;;;inputField.titleL10nKey;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
