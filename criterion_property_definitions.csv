@@ -2,12 +2,12 @@
 INVENTORY_DB;inventory.id;LONG;;;;;;;;;inventory.id;EQ, NE, TRUE
 INVENTORY_DB;inventory.department.id;LONG;Department;;getName;;completeDepartment;ctsms.Department;;;inventory.department.id;EQ, NE, IS_EQ_CONTEXT_USER_DEPARTMENT_ID
 INVENTORY_DB;inventory.category.id;LONG;InventoryCategory;;;;;;getFilterInventoryCategories;;inventory.category.id;EQ, NE
-INVENTORY_DB;inventory.name;STRING;;;;;;;;;inventory.name;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+INVENTORY_DB;inventory.name;STRING;;;;;;;;;inventory.name;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 INVENTORY_DB;inventory.bookable;BOOLEAN;;;;;;;;;inventory.bookable;EQ, NE
 INVENTORY_DB;inventory.deferredDelete;BOOLEAN;;;;;;;;;inventory.deferredDelete;EQ, NE
 INVENTORY_DB;inventory.parent.id;LONG;;;;;;;;INVENTORY_DB;inventory.parent.id;EQ, NE, IS_NULL
 INVENTORY_DB;inventory.owner.id;LONG;;;;;;;;STAFF_DB;inventory.owner.id;EQ, NE, IS_NULL, IS_EQ_CONTEXT_IDENTITY_ID
-INVENTORY_DB;inventory.tagValues.value;STRING;;;;;;;;;inventory.tagValues.value;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+INVENTORY_DB;inventory.tagValues.value;STRING;;;;;;;;;inventory.tagValues.value;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 INVENTORY_DB;inventory.tagValues.tag.id;LONG;InventoryTag;getAllInventoryTags;getName;getId;;;;;inventory.tagValues.tag.id;EQ, NE
 INVENTORY_DB;inventory.tagValues;LONG;;;;;;;;;inventory.tagValues;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 INVENTORY_DB;inventory.bookings.onBehalfOf.id;LONG;;;;;;;;STAFF_DB;inventory.bookings.onBehalfOf.id;EQ, NE, IS_EQ_CONTEXT_IDENTITY_ID
@@ -23,12 +23,12 @@ INVENTORY_DB;inventory.statusEntries.type.inventoryActive;BOOLEAN;;;;;;;;;invent
 STAFF_DB;staff.id;LONG;;;;;;;;;staff.id;EQ, NE, TRUE
 STAFF_DB;staff.department.id;LONG;Department;;getName;;completeDepartment;ctsms.Department;;;staff.department.id;EQ, NE, IS_EQ_CONTEXT_USER_DEPARTMENT_ID
 STAFF_DB;staff.category.id;LONG;StaffCategory;;;;;;getFilterStaffCategories;;staff.category.id;EQ, NE
-STAFF_DB;staff.personParticulars.firstName;STRING;;;;;;;;;staff.personParticulars.firstName;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+STAFF_DB;staff.personParticulars.firstName;STRING;;;;;;;;;staff.personParticulars.firstName;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 STAFF_DB;staff.personParticulars.firstNameNormalized;STRING;;;;;;;;;staff.personParticulars.firstNameNormalized;EQ, NE, GT, GE, LT, LE
-STAFF_DB;staff.personParticulars.lastName;STRING;;;;;;;;;staff.personParticulars.lastName;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+STAFF_DB;staff.personParticulars.lastName;STRING;;;;;;;;;staff.personParticulars.lastName;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 STAFF_DB;staff.personParticulars.lastNameNormalized;STRING;;;;;;;;;staff.personParticulars.lastNameNormalized;EQ, NE, GT, GE, LT, LE
-STAFF_DB;staff.personParticulars.cvAcademicTitle;STRING;;;;;completeTitle;;;;staff.personParticulars.cvAcademicTitle;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
-STAFF_DB;staff.organisationParticulars.organisationName;STRING;;;;;;;;;staff.organisationParticulars.organisationName;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+STAFF_DB;staff.personParticulars.cvAcademicTitle;STRING;;;;;completeTitle;;;;staff.personParticulars.cvAcademicTitle;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+STAFF_DB;staff.organisationParticulars.organisationName;STRING;;;;;;;;;staff.organisationParticulars.organisationName;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 STAFF_DB;staff.organisationParticulars.organisationNameNormalized;STRING;;;;;;;;;staff.organisationParticulars.organisationNameNormalized;EQ, NE, GT, GE, LT, LE
 STAFF_DB;staff.personParticulars.dateOfBirth;DATE;;;;;;;;;staff.personParticulars.dateOfBirth;EQ, NE, GT, GE, LT, LE
 STAFF_DB;staff.person;BOOLEAN;;;;;;;;;staff.person;EQ, NE
@@ -45,10 +45,10 @@ STAFF_DB;staff.participations.course.stop;STRING;VariablePeriod;;;;;;getFilterVa
 STAFF_DB;staff.participations;LONG;;;;;;;;;staff.participations;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 STAFF_DB;staff.cvPositions;LONG;;;;;;;;;staff.cvPositions;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 STAFF_DB;staff.cvPositions.section.id;LONG;CvSection;;;;;;getFilterCvSections;;staff.cvPositions.section.id;EQ, NE
-STAFF_DB;staff.tagValues.value;STRING;;;;;;;;;staff.tagValues.value;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+STAFF_DB;staff.tagValues.value;STRING;;;;;;;;;staff.tagValues.value;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 STAFF_DB;staff.tagValues.tag.id;LONG;StaffTag;getAllStaffTags;getName;getId;;;;;staff.tagValues.tag.id;EQ, NE
 STAFF_DB;staff.tagValues;LONG;;;;;;;;;staff.tagValues;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
-STAFF_DB;staff.contactDetailValues.value;STRING;;;;;;;;;staff.contactDetailValues.value;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+STAFF_DB;staff.contactDetailValues.value;STRING;;;;;;;;;staff.contactDetailValues.value;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 STAFF_DB;staff.contactDetailValues.type.id;LONG;ContactDetailType;;;;;;getFilterContactDetailTypes;;staff.contactDetailValues.type.id;EQ, NE
 STAFF_DB;staff.contactDetailValues;LONG;;;;;;;;;staff.contactDetailValues;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 STAFF_DB;staff.contactDetailValues.na;BOOLEAN;;;;;;;;;staff.contactDetailValues.na;EQ, NE
@@ -68,7 +68,7 @@ COURSE_DB;course.id;LONG;;;;;;;;;course.id;EQ, NE, TRUE
 COURSE_DB;course.department.id;LONG;Department;;getName;;completeDepartment;ctsms.Department;;;course.department.id;EQ, NE, IS_EQ_CONTEXT_USER_DEPARTMENT_ID
 COURSE_DB;course.category.id;LONG;CourseCategory;;;;;;getFilterCourseCategories;;course.category.id;EQ, NE
 COURSE_DB;course.trial.id;LONG;;;;;;;;TRIAL_DB;course.trial.id;EQ, NE
-COURSE_DB;course.name;STRING;;;;;;;;;course.name;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+COURSE_DB;course.name;STRING;;;;;;;;;course.name;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 COURSE_DB;course.stop;DATE;;;;;;;;;course.stop;EQ, NE, GT, GE, LT, LE
 COURSE_DB;course.stop;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;course.stopByPeriod;IS_EQ_TODAY, IS_NE_TODAY, IS_GT_TODAY, IS_GE_TODAY, IS_LT_TODAY, IS_LE_TODAY, IS_GT_TODAY_PLUS_PERIOD, IS_GE_TODAY_PLUS_PERIOD, IS_EQ_TODAY_PLUS_PERIOD, IS_NE_TODAY_PLUS_PERIOD, IS_LT_TODAY_PLUS_PERIOD, IS_LE_TODAY_PLUS_PERIOD, IS_GT_TODAY_MINUS_PERIOD, IS_GE_TODAY_MINUS_PERIOD, IS_EQ_TODAY_MINUS_PERIOD, IS_NE_TODAY_MINUS_PERIOD, IS_LT_TODAY_MINUS_PERIOD, IS_LE_TODAY_MINUS_PERIOD
 COURSE_DB;course.participationDeadline;TIMESTAMP;;;;;;;;;course.participationDeadline;EQ, NE, GT, GE, LT, LE
@@ -86,7 +86,7 @@ COURSE_DB;course.lecturers.staff.id;LONG;;;;;;;;STAFF_DB;course.lecturers.staff.
 COURSE_DB;course.lecturers;LONG;;;;;;;;;course.lecturers;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 TRIAL_DB;trial.id;LONG;;;;;;;;;trial.id;EQ, NE, TRUE
 TRIAL_DB;trial.department.id;LONG;Department;;getName;;completeDepartment;ctsms.Department;;;trial.department.id;EQ, NE, IS_EQ_CONTEXT_USER_DEPARTMENT_ID
-TRIAL_DB;trial.name;STRING;;;;;;;;;trial.name;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+TRIAL_DB;trial.name;STRING;;;;;;;;;trial.name;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 TRIAL_DB;trial.status.id;LONG;TrialStatusType;;;;;;getFilterTrialStatusTypes;;trial.status.id;EQ, NE
 TRIAL_DB;trial.type.id;LONG;TrialType;;;;;;getFilterTrialTypes;;trial.type.id;EQ, NE
 TRIAL_DB;trial.sponsoring.id;LONG;SponsoringType;;;;;;getFilterSponsoringTypes;;trial.sponsoring.id;EQ, NE
@@ -109,15 +109,15 @@ TRIAL_DB;trial.events.start;TIMESTAMP;;;;;;;;;trial.events.start;IS_NULL, EQ, NE
 TRIAL_DB;trial.events.start;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;trial.events.startByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
 TRIAL_DB;trial.probandListEntries.proband.id;LONG;;;;;;;;PROBAND_DB;trial.probandListEntries.proband.id;EQ, NE
 TRIAL_DB;trial.probandListEntries;LONG;;;;;;;;;trial.probandListEntries;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
-TRIAL_DB;trial.tagValues.value;STRING;;;;;;;;;trial.tagValues.value;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+TRIAL_DB;trial.tagValues.value;STRING;;;;;;;;;trial.tagValues.value;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 TRIAL_DB;trial.tagValues.tag.id;LONG;TrialTag;getAllTrialTags;getName;getId;;;;;trial.tagValues.tag.id;EQ, NE
 TRIAL_DB;trial.tagValues;LONG;;;;;;;;;trial.tagValues;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 TRIAL_DB;trial.dutyRosterTurns;LONG;;;;;;;;;trial.dutyRosterTurns;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 TRIAL_DB;trial.courses;LONG;;;;;;;;;trial.courses;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 INPUT_FIELD_DB;inputField.id;LONG;;;;;;;;;inputField.id;EQ, NE, TRUE
-INPUT_FIELD_DB;inputField.nameL10nKey;STRING;;;;;;;;;inputField.nameL10nKey;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
-INPUT_FIELD_DB;inputField.titleL10nKey;STRING;;;;;;;;;inputField.titleL10nKey;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
-INPUT_FIELD_DB;inputField.externalId;STRING;;;;;;;;;inputField.externalId;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+INPUT_FIELD_DB;inputField.nameL10nKey;STRING;;;;;;;;;inputField.nameL10nKey;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+INPUT_FIELD_DB;inputField.titleL10nKey;STRING;;;;;;;;;inputField.titleL10nKey;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+INPUT_FIELD_DB;inputField.externalId;STRING;;;;;;;;;inputField.externalId;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 INPUT_FIELD_DB;inputField.localized;BOOLEAN;;;;;;;;;inputField.localized;EQ, NE
 #INPUT_FIELD_DB;inputField.timePreset;LONG;;;;;;;;;inputField.timePreset_LONG;HOUR_GT,HOUR_LT,MINUTE_GT,MINUTE_LT
 #INPUT_FIELD_DB;inputField.timePreset;TIME;;;;;;;;;inputField.timePreset_TIME;EQ, GT, LT, NE
@@ -125,14 +125,14 @@ INPUT_FIELD_DB;inputField.inquiries.trial.id;LONG;;;;;;;;TRIAL_DB;inputField.inq
 INPUT_FIELD_DB;inputField.listEntryTags.trial.id;LONG;;;;;;;;TRIAL_DB;inputField.listEntryTags.trial.id;EQ, NE
 INPUT_FIELD_DB;inputField.ecrfFields.trial.id;LONG;;;;;;;;TRIAL_DB;inputField.ecrfFields.trial.id;EQ, NE
 INPUT_FIELD_DB;inputField.selectionSetValues;LONG;;;;;;;;;inputField.selectionSetValues;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
-INPUT_FIELD_DB;inputField.selectionSetValues.nameL10nKey;STRING;;;;;;;;;inputField.selectionSetValues.nameL10nKey;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
-INPUT_FIELD_DB;inputField.selectionSetValues.value;STRING;;;;;completeInputFieldSelectionSetValueValue;;;;inputField.selectionSetValues.value;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+INPUT_FIELD_DB;inputField.selectionSetValues.nameL10nKey;STRING;;;;;;;;;inputField.selectionSetValues.nameL10nKey;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+INPUT_FIELD_DB;inputField.selectionSetValues.value;STRING;;;;;completeInputFieldSelectionSetValueValue;;;;inputField.selectionSetValues.value;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 INPUT_FIELD_DB;inputField.fieldType;STRING;InputFieldType;;;;;;getFilterInputFieldTypes;;inputField.fieldType;EQ, NE
-INPUT_FIELD_DB;inputField.category;STRING;;;;;;;;;inputField.category;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+INPUT_FIELD_DB;inputField.category;STRING;;;;;;;;;inputField.category;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 INPUT_FIELD_DB;inputField.deferredDelete;BOOLEAN;;;;;;;;;inputField.deferredDelete;EQ, NE
 INPUT_FIELD_DB;inputField.photo;BOOLEAN;;;;;;;;;inputField.photo;EQ, NE
 INPUT_FIELD_DB;inputField.allowedMimeTypes;LONG;;;;;;;;;inputField.allowedMimeTypes;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
-INPUT_FIELD_DB;inputField.allowedMimeTypes.mimeType;STRING;;;;;;;;;inputField.allowedMimeTypes.mimeType;EQ, NE, LIKE, ILIKE
+INPUT_FIELD_DB;inputField.allowedMimeTypes.mimeType;STRING;;;;;;;;;inputField.allowedMimeTypes.mimeType;EQ, NE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 PROBAND_DB;proband.id;LONG;;;;;;;;;proband.id;EQ, NE, TRUE
 PROBAND_DB;proband.department.id;LONG;Department;;getName;;completeDepartment;ctsms.Department;;;proband.department.id;EQ, NE, IS_EQ_CONTEXT_USER_DEPARTMENT_ID
 PROBAND_DB;proband.category.id;LONG;ProbandCategory;;;;;;getFilterProbandCategories;;proband.category.id;EQ, NE
@@ -144,12 +144,12 @@ PROBAND_DB;proband.personParticulars.lastNameIndex;STRING;;;;;;;;;proband.person
 PROBAND_DB;proband.personParticulars.dateOfBirthHash;DATE_HASH;;;;;;;;;proband.personParticulars.dateOfBirthHash;EQ, NE
 PROBAND_DB;proband.personParticulars.yearOfBirth;LONG;;;;;;;;;proband.personParticulars.yearOfBirth;EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.personParticulars.gender;STRING;Sex;;;;;;getFilterSexes;;proband.personParticulars.gender;EQ, NE
-PROBAND_DB;proband.personParticulars.alias;STRING;;;;;;;;;proband.personParticulars.alias;IS_NULL, EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+PROBAND_DB;proband.personParticulars.alias;STRING;;;;;;;;;proband.personParticulars.alias;IS_NULL, EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 PROBAND_DB;proband.personParticulars.aliasNormalized;STRING;;;;;;;;;proband.personParticulars.aliasNormalized;IS_NULL, EQ, NE, GT, GE, LT, LE
-PROBAND_DB;proband.animalParticulars.animalName;STRING;;;;;;;;;proband.animalParticulars.animalName;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+PROBAND_DB;proband.animalParticulars.animalName;STRING;;;;;;;;;proband.animalParticulars.animalName;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 PROBAND_DB;proband.animalParticulars.dateOfBirth;DATE;;;;;;;;;proband.animalParticulars.dateOfBirth;EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.animalParticulars.gender;STRING;Sex;;;;;;getFilterSexes;;proband.animalParticulars.gender;EQ, NE
-PROBAND_DB;proband.animalParticulars.alias;STRING;;;;;;;;;proband.animalParticulars.alias;IS_NULL, EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+PROBAND_DB;proband.animalParticulars.alias;STRING;;;;;;;;;proband.animalParticulars.alias;IS_NULL, EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 #PROBAND_DB;proband.available;BOOLEAN;;;;;;;;;proband.available;EQ, NE
 PROBAND_DB;proband.person;BOOLEAN;;;;;;;;;proband.person;EQ, NE
 PROBAND_DB;proband.blinded;BOOLEAN;;;;;;;;;proband.blinded;EQ, NE
@@ -161,27 +161,27 @@ PROBAND_DB;proband.privacyConsentStatus.id;LONG;PrivacyConsentStatusType;;;;;;ge
 PROBAND_DB;proband.privacyConsentStatus.autoDelete;BOOLEAN;;;;;;;;;proband.privacyConsentStatus.autoDelete;EQ, NE
 PROBAND_DB;proband.autoDeleteDeadline;DATE;;;;;;;;;proband.autoDeleteDeadline;EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.autoDeleteDeadline;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;proband.autoDeleteDeadlineByPeriod;IS_EQ_TODAY, IS_NE_TODAY, IS_GT_TODAY, IS_GE_TODAY, IS_LT_TODAY, IS_LE_TODAY, IS_GT_TODAY_PLUS_PERIOD, IS_GE_TODAY_PLUS_PERIOD, IS_EQ_TODAY_PLUS_PERIOD, IS_NE_TODAY_PLUS_PERIOD, IS_LT_TODAY_PLUS_PERIOD, IS_LE_TODAY_PLUS_PERIOD, IS_GT_TODAY_MINUS_PERIOD, IS_GE_TODAY_MINUS_PERIOD, IS_EQ_TODAY_MINUS_PERIOD, IS_NE_TODAY_MINUS_PERIOD, IS_LT_TODAY_MINUS_PERIOD, IS_LE_TODAY_MINUS_PERIOD
-PROBAND_DB;proband.diagnoses.code.systematics.blocks.preferredRubricLabel;STRING;;;;;completeIcdSystBlockPreferredRubricLabel;;;;proband.diagnoses.code.systematics.blocks.preferredRubricLabel;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
-PROBAND_DB;proband.diagnoses.code.systematics.categories.preferredRubricLabel;STRING;;;;;completeIcdSystCategoryPreferredRubricLabel;;;;proband.diagnoses.code.systematics.categories.preferredRubricLabel;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
-PROBAND_DB;proband.diagnoses.code.text;STRING;;;;;completeAlphaIdText;;;;proband.diagnoses.code.text;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
-PROBAND_DB;proband.diagnoses.code.primaryCode;STRING;;;;;completeAlphaIdCode;;;;proband.diagnoses.code.primaryCode;EQ, NE, LIKE, ILIKE
+PROBAND_DB;proband.diagnoses.code.systematics.blocks.preferredRubricLabel;STRING;;;;;completeIcdSystBlockPreferredRubricLabel;;;;proband.diagnoses.code.systematics.blocks.preferredRubricLabel;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+PROBAND_DB;proband.diagnoses.code.systematics.categories.preferredRubricLabel;STRING;;;;;completeIcdSystCategoryPreferredRubricLabel;;;;proband.diagnoses.code.systematics.categories.preferredRubricLabel;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+PROBAND_DB;proband.diagnoses.code.text;STRING;;;;;completeAlphaIdText;;;;proband.diagnoses.code.text;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+PROBAND_DB;proband.diagnoses.code.primaryCode;STRING;;;;;completeAlphaIdCode;;;;proband.diagnoses.code.primaryCode;EQ, NE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 PROBAND_DB;proband.diagnoses.start;DATE;;;;;;;;;proband.diagnoses.start;IS_NULL, EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.diagnoses.start;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;proband.diagnoses.startByPeriod;IS_EQ_TODAY, IS_NE_TODAY, IS_GT_TODAY, IS_GE_TODAY, IS_LT_TODAY, IS_LE_TODAY, IS_GT_TODAY_PLUS_PERIOD, IS_GE_TODAY_PLUS_PERIOD, IS_EQ_TODAY_PLUS_PERIOD, IS_NE_TODAY_PLUS_PERIOD, IS_LT_TODAY_PLUS_PERIOD, IS_LE_TODAY_PLUS_PERIOD, IS_GT_TODAY_MINUS_PERIOD, IS_GE_TODAY_MINUS_PERIOD, IS_EQ_TODAY_MINUS_PERIOD, IS_NE_TODAY_MINUS_PERIOD, IS_LT_TODAY_MINUS_PERIOD, IS_LE_TODAY_MINUS_PERIOD
 PROBAND_DB;proband.diagnoses.stop;DATE;;;;;;;;;proband.diagnoses.stop;IS_NULL, EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.diagnoses.stop;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;proband.diagnoses.stopByPeriod;IS_EQ_TODAY, IS_NE_TODAY, IS_GT_TODAY, IS_GE_TODAY, IS_LT_TODAY, IS_LE_TODAY, IS_GT_TODAY_PLUS_PERIOD, IS_GE_TODAY_PLUS_PERIOD, IS_EQ_TODAY_PLUS_PERIOD, IS_NE_TODAY_PLUS_PERIOD, IS_LT_TODAY_PLUS_PERIOD, IS_LE_TODAY_PLUS_PERIOD, IS_GT_TODAY_MINUS_PERIOD, IS_GE_TODAY_MINUS_PERIOD, IS_EQ_TODAY_MINUS_PERIOD, IS_NE_TODAY_MINUS_PERIOD, IS_LT_TODAY_MINUS_PERIOD, IS_LE_TODAY_MINUS_PERIOD
 PROBAND_DB;proband.diagnoses;LONG;;;;;;;;;proband.diagnoses;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
-PROBAND_DB;proband.medications.asp.name;STRING;;;;;completeAspName;;;;proband.medications.asp.name;EQ, NE, LIKE, ILIKE
-PROBAND_DB;proband.medications.asp.atcCodes.code;STRING;;;;;completeAspAtcCodeCode;;;;proband.medications.asp.atcCodes.code;EQ, NE, LIKE, ILIKE
-PROBAND_DB;proband.medications.substances.name;STRING;;;;;completeAspSubstanceName;;;;proband.medications.substances.name;EQ, NE, LIKE, ILIKE
+PROBAND_DB;proband.medications.asp.name;STRING;;;;;completeAspName;;;;proband.medications.asp.name;EQ, NE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+PROBAND_DB;proband.medications.asp.atcCodes.code;STRING;;;;;completeAspAtcCodeCode;;;;proband.medications.asp.atcCodes.code;EQ, NE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+PROBAND_DB;proband.medications.substances.name;STRING;;;;;completeAspSubstanceName;;;;proband.medications.substances.name;EQ, NE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 PROBAND_DB;proband.medications.start;DATE;;;;;;;;;proband.medications.start;IS_NULL, EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.medications.start;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;proband.medications.startByPeriod;IS_EQ_TODAY, IS_NE_TODAY, IS_GT_TODAY, IS_GE_TODAY, IS_LT_TODAY, IS_LE_TODAY, IS_GT_TODAY_PLUS_PERIOD, IS_GE_TODAY_PLUS_PERIOD, IS_EQ_TODAY_PLUS_PERIOD, IS_NE_TODAY_PLUS_PERIOD, IS_LT_TODAY_PLUS_PERIOD, IS_LE_TODAY_PLUS_PERIOD, IS_GT_TODAY_MINUS_PERIOD, IS_GE_TODAY_MINUS_PERIOD, IS_EQ_TODAY_MINUS_PERIOD, IS_NE_TODAY_MINUS_PERIOD, IS_LT_TODAY_MINUS_PERIOD, IS_LE_TODAY_MINUS_PERIOD
 PROBAND_DB;proband.medications.stop;DATE;;;;;;;;;proband.medications.stop;IS_NULL, EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.medications.stop;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;proband.medications.stopByPeriod;IS_EQ_TODAY, IS_NE_TODAY, IS_GT_TODAY, IS_GE_TODAY, IS_LT_TODAY, IS_LE_TODAY, IS_GT_TODAY_PLUS_PERIOD, IS_GE_TODAY_PLUS_PERIOD, IS_EQ_TODAY_PLUS_PERIOD, IS_NE_TODAY_PLUS_PERIOD, IS_LT_TODAY_PLUS_PERIOD, IS_LE_TODAY_PLUS_PERIOD, IS_GT_TODAY_MINUS_PERIOD, IS_GE_TODAY_MINUS_PERIOD, IS_EQ_TODAY_MINUS_PERIOD, IS_NE_TODAY_MINUS_PERIOD, IS_LT_TODAY_MINUS_PERIOD, IS_LE_TODAY_MINUS_PERIOD
 PROBAND_DB;proband.medications;LONG;;;;;;;;;proband.medications;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
-PROBAND_DB;proband.procedures.code.systematics.blocks.preferredRubricLabel;STRING;;;;;completeOpsSystBlockPreferredRubricLabel;;;;proband.procedures.code.systematics.blocks.preferredRubricLabel;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
-PROBAND_DB;proband.procedures.code.systematics.categories.preferredRubricLabel;STRING;;;;;completeOpsSystCategoryPreferredRubricLabel;;;;proband.procedures.code.systematics.categories.preferredRubricLabel;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
-PROBAND_DB;proband.procedures.code.text;STRING;;;;;completeOpsCodeText;;;;proband.procedures.code.text;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
-PROBAND_DB;proband.procedures.code.firstCode;STRING;;;;;completeOpsCodeCode;;;;proband.procedures.code.firstCode;EQ, NE, LIKE, ILIKE
+PROBAND_DB;proband.procedures.code.systematics.blocks.preferredRubricLabel;STRING;;;;;completeOpsSystBlockPreferredRubricLabel;;;;proband.procedures.code.systematics.blocks.preferredRubricLabel;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+PROBAND_DB;proband.procedures.code.systematics.categories.preferredRubricLabel;STRING;;;;;completeOpsSystCategoryPreferredRubricLabel;;;;proband.procedures.code.systematics.categories.preferredRubricLabel;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+PROBAND_DB;proband.procedures.code.text;STRING;;;;;completeOpsCodeText;;;;proband.procedures.code.text;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+PROBAND_DB;proband.procedures.code.firstCode;STRING;;;;;completeOpsCodeCode;;;;proband.procedures.code.firstCode;EQ, NE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 PROBAND_DB;proband.procedures.start;DATE;;;;;;;;;proband.procedures.start;IS_NULL, EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.procedures.start;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;proband.procedures.startByPeriod;IS_EQ_TODAY, IS_NE_TODAY, IS_GT_TODAY, IS_GE_TODAY, IS_LT_TODAY, IS_LE_TODAY, IS_GT_TODAY_PLUS_PERIOD, IS_GE_TODAY_PLUS_PERIOD, IS_EQ_TODAY_PLUS_PERIOD, IS_NE_TODAY_PLUS_PERIOD, IS_LT_TODAY_PLUS_PERIOD, IS_LE_TODAY_PLUS_PERIOD, IS_GT_TODAY_MINUS_PERIOD, IS_GE_TODAY_MINUS_PERIOD, IS_EQ_TODAY_MINUS_PERIOD, IS_NE_TODAY_MINUS_PERIOD, IS_LT_TODAY_MINUS_PERIOD, IS_LE_TODAY_MINUS_PERIOD
 PROBAND_DB;proband.procedures.stop;DATE;;;;;;;;;proband.procedures.stop;IS_NULL, EQ, NE, GT, GE, LT, LE
@@ -200,7 +200,7 @@ PROBAND_DB;proband.inquiryValues.inquiry.trial.id;LONG;;;;;;;;TRIAL_DB;proband.i
 PROBAND_DB;proband.inquiryValues.modifiedTimestamp;TIMESTAMP;;;;;;;;;proband.inquiryValues.modifiedTimestamp;EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.inquiryValues.modifiedTimestamp;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;proband.inquiryValues.modifiedTimestampByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
 PROBAND_DB;proband.inquiryValues.modifiedUser.id;LONG;;;;;;;;USER_DB;proband.inquiryValues.modifiedUser.id;EQ, NE
-PROBAND_DB;proband.inquiryValues.value.stringValue;STRING;;;;;completeInputFieldTextValue;;;;proband.inquiryValues.value.stringValue;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+PROBAND_DB;proband.inquiryValues.value.stringValue;STRING;;;;;completeInputFieldTextValue;;;;proband.inquiryValues.value.stringValue;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 PROBAND_DB;proband.inquiryValues.value.booleanValue;BOOLEAN;;;;;;;;;proband.inquiryValues.value.booleanValue;EQ, NE
 PROBAND_DB;proband.inquiryValues.value.longValue;LONG;;;;;;;;;proband.inquiryValues.value.longValue;EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.inquiryValues.value.floatValue;FLOAT;;;;;;;;;proband.inquiryValues.value.floatValue;EQ, NE, GT, GE, LT, LE
@@ -212,11 +212,11 @@ PROBAND_DB;proband.inquiryValues.value.timeValue;TIME;;;;;;;;;proband.inquiryVal
 PROBAND_DB;proband.inquiryValues.value.timeValue;LONG;;;;;;;;;proband.inquiryValues.value.timeValueByHourMinute;HOUR_EQ, HOUR_GE, HOUR_GT, HOUR_LE, HOUR_LT, HOUR_NE, MINUTE_EQ, MINUTE_GE, MINUTE_GT, MINUTE_LE, MINUTE_LT, MINUTE_NE
 #PROBAND_DB;proband.inquiryValues.value.selectionValues.id;LONG;InputFieldSelectionSetValue;getAllInquiryInputFieldSelectionSetValues;getUniqueName;getId;;;;;proband.inquiryValues.value.selectionValues.id;EQ, NE
 PROBAND_DB;proband.inquiryValues.value.selectionValues.id;LONG;InputFieldSelectionSetValue;;getUniqueName;;completeInquiryInputFieldSelectionSetValue;ctsms.InputFieldSelectionSetValue;;;proband.inquiryValues.value.selectionValues.id;EQ, NE
-PROBAND_DB;proband.inquiryValues.value.selectionValues.value;STRING;;;;;completeInputFieldSelectionSetValueValue;;;;proband.inquiryValues.value.selectionValues.value;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+PROBAND_DB;proband.inquiryValues.value.selectionValues.value;STRING;;;;;completeInputFieldSelectionSetValueValue;;;;proband.inquiryValues.value.selectionValues.value;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 PROBAND_DB;proband.inquiryValues.value.selectionValues;LONG;;;;;;;;;proband.inquiryValues.value.selectionValues;IS_NULL, IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 PROBAND_DB;proband.inquiryValues.value.fileValue.id;LONG;;;;;;;;;proband.inquiryValues.value.fileValue.id;IS_NULL, IS_NOT_NULL
-PROBAND_DB;proband.inquiryValues.value.fileValue.fileName;STRING;;;;;;;;;proband.inquiryValues.value.fileValue.fileName;EQ, NE, LIKE, ILIKE
-PROBAND_DB;proband.inquiryValues.value.fileValue.contentType.mimeType;STRING;;;;;;;;;proband.inquiryValues.value.fileValue.contentType.mimeType;EQ, NE, LIKE, ILIKE
+PROBAND_DB;proband.inquiryValues.value.fileValue.fileName;STRING;;;;;;;;;proband.inquiryValues.value.fileValue.fileName;EQ, NE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+PROBAND_DB;proband.inquiryValues.value.fileValue.contentType.mimeType;STRING;;;;;;;;;proband.inquiryValues.value.fileValue.contentType.mimeType;EQ, NE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 PROBAND_DB;proband.inquiryValues.value.fileValue.size;LONG;;;;;;;;;proband.inquiryValues.value.fileValue.size;EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.inquiryValues.value.fileValue.md5;STRING;;;;;;;;;proband.inquiryValues.value.fileValue.md5;EQ, NE, ILIKE
 #PROBAND_DB;proband.trialParticipations.tagValues.tag.id;LONG;ProbandListEntryTag;getAllProbandListEntryTags;getUniqueName;getId;;;;;proband.trialParticipations.tagValues.tag.id;EQ, NE
@@ -228,7 +228,7 @@ PROBAND_DB;proband.trialParticipations.tagValues;LONG;;;;;;;;;proband.trialParti
 PROBAND_DB;proband.trialParticipations.tagValues.modifiedTimestamp;TIMESTAMP;;;;;;;;;proband.trialParticipations.tagValues.modifiedTimestamp;EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.trialParticipations.tagValues.modifiedTimestamp;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;proband.trialParticipations.tagValues.modifiedTimestampByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
 PROBAND_DB;proband.trialParticipations.tagValues.modifiedUser.id;LONG;;;;;;;;USER_DB;proband.trialParticipations.tagValues.modifiedUser.id;EQ, NE
-PROBAND_DB;proband.trialParticipations.tagValues.value.stringValue;STRING;;;;;completeInputFieldTextValue;;;;proband.trialParticipations.tagValues.value.stringValue;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+PROBAND_DB;proband.trialParticipations.tagValues.value.stringValue;STRING;;;;;completeInputFieldTextValue;;;;proband.trialParticipations.tagValues.value.stringValue;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 PROBAND_DB;proband.trialParticipations.tagValues.value.booleanValue;BOOLEAN;;;;;;;;;proband.trialParticipations.tagValues.value.booleanValue;EQ, NE
 PROBAND_DB;proband.trialParticipations.tagValues.value.longValue;LONG;;;;;;;;;proband.trialParticipations.tagValues.value.longValue;EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.trialParticipations.tagValues.value.floatValue;FLOAT;;;;;;;;;proband.trialParticipations.tagValues.value.floatValue;EQ, NE, GT, GE, LT, LE
@@ -240,11 +240,11 @@ PROBAND_DB;proband.trialParticipations.tagValues.value.timeValue;TIME;;;;;;;;;pr
 PROBAND_DB;proband.trialParticipations.tagValues.value.timeValue;LONG;;;;;;;;;proband.trialParticipations.tagValues.value.timeValueByHourMinute;HOUR_EQ, HOUR_GE, HOUR_GT, HOUR_LE, HOUR_LT, HOUR_NE, MINUTE_EQ, MINUTE_GE, MINUTE_GT, MINUTE_LE, MINUTE_LT, MINUTE_NE
 #PROBAND_DB;proband.trialParticipations.tagValues.value.selectionValues.id;LONG;InputFieldSelectionSetValue;getAllProbandListEntryTagInputFieldSelectionSetValues;getUniqueName;getId;;;;;proband.trialParticipations.tagValues.value.selectionValues.id;EQ, NE
 PROBAND_DB;proband.trialParticipations.tagValues.value.selectionValues.id;LONG;InputFieldSelectionSetValue;;getUniqueName;;completeProbandListEntryTagInputFieldSelectionSetValue;ctsms.InputFieldSelectionSetValue;;;proband.trialParticipations.tagValues.value.selectionValues.id;EQ, NE
-PROBAND_DB;proband.trialParticipations.tagValues.value.selectionValues.value;STRING;;;;;completeInputFieldSelectionSetValueValue;;;;proband.trialParticipations.tagValues.value.selectionValues.value;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+PROBAND_DB;proband.trialParticipations.tagValues.value.selectionValues.value;STRING;;;;;completeInputFieldSelectionSetValueValue;;;;proband.trialParticipations.tagValues.value.selectionValues.value;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 PROBAND_DB;proband.trialParticipations.tagValues.value.selectionValues;LONG;;;;;;;;;proband.trialParticipations.tagValues.value.selectionValues;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 PROBAND_DB;proband.trialParticipations.tagValues.value.fileValue.id;LONG;;;;;;;;;proband.trialParticipations.tagValues.value.fileValue.id;IS_NULL, IS_NOT_NULL
-PROBAND_DB;proband.trialParticipations.tagValues.value.fileValue.fileName;STRING;;;;;;;;;proband.trialParticipations.tagValues.value.fileValue.fileName;EQ, NE, LIKE, ILIKE
-PROBAND_DB;proband.trialParticipations.tagValues.value.fileValue.contentType.mimeType;STRING;;;;;;;;;proband.trialParticipations.tagValues.value.fileValue.contentType.mimeType;EQ, NE, LIKE, ILIKE
+PROBAND_DB;proband.trialParticipations.tagValues.value.fileValue.fileName;STRING;;;;;;;;;proband.trialParticipations.tagValues.value.fileValue.fileName;EQ, NE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+PROBAND_DB;proband.trialParticipations.tagValues.value.fileValue.contentType.mimeType;STRING;;;;;;;;;proband.trialParticipations.tagValues.value.fileValue.contentType.mimeType;EQ, NE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 PROBAND_DB;proband.trialParticipations.tagValues.value.fileValue.size;LONG;;;;;;;;;proband.trialParticipations.tagValues.value.fileValue.size;EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.trialParticipations.tagValues.value.fileValue.md5;STRING;;;;;;;;;proband.trialParticipations.tagValues.value.fileValue.md5;EQ, NE, ILIKE
 PROBAND_DB;proband.tagValues.valueHash;STRING_HASH;;;;;;;;;proband.tagValues.valueHash;EQ, NE
@@ -259,7 +259,7 @@ PROBAND_DB;proband.trialParticipations.ecrfValues;LONG;;;;;;;;;proband.trialPart
 PROBAND_DB;proband.trialParticipations.ecrfValues.modifiedTimestamp;TIMESTAMP;;;;;;;;;proband.trialParticipations.ecrfValues.modifiedTimestamp;EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.trialParticipations.ecrfValues.modifiedTimestamp;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;proband.trialParticipations.ecrfValues.modifiedTimestampByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
 PROBAND_DB;proband.trialParticipations.ecrfValues.modifiedUser.id;LONG;;;;;;;;USER_DB;proband.trialParticipations.ecrfValues.modifiedUser.id;EQ, NE
-PROBAND_DB;proband.trialParticipations.ecrfValues.value.stringValue;STRING;;;;;completeInputFieldTextValue;;;;proband.trialParticipations.ecrfValues.value.stringValue;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+PROBAND_DB;proband.trialParticipations.ecrfValues.value.stringValue;STRING;;;;;completeInputFieldTextValue;;;;proband.trialParticipations.ecrfValues.value.stringValue;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 PROBAND_DB;proband.trialParticipations.ecrfValues.value.booleanValue;BOOLEAN;;;;;;;;;proband.trialParticipations.ecrfValues.value.booleanValue;EQ, NE
 PROBAND_DB;proband.trialParticipations.ecrfValues.value.longValue;LONG;;;;;;;;;proband.trialParticipations.ecrfValues.value.longValue;EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.trialParticipations.ecrfValues.value.floatValue;FLOAT;;;;;;;;;proband.trialParticipations.ecrfValues.value.floatValue;EQ, NE, GT, GE, LT, LE
@@ -271,11 +271,11 @@ PROBAND_DB;proband.trialParticipations.ecrfValues.value.timeValue;TIME;;;;;;;;;p
 PROBAND_DB;proband.trialParticipations.ecrfValues.value.timeValue;LONG;;;;;;;;;proband.trialParticipations.ecrfValues.value.timeValueByHourMinute;HOUR_EQ, HOUR_GE, HOUR_GT, HOUR_LE, HOUR_LT, HOUR_NE, MINUTE_EQ, MINUTE_GE, MINUTE_GT, MINUTE_LE, MINUTE_LT, MINUTE_NE
 #PROBAND_DB;proband.trialParticipations.ecrfValues.value.selectionValues.id;LONG;InputFieldSelectionSetValue;getAllEcrfFieldInputFieldSelectionSetValues;getUniqueName;getId;;;;;proband.trialParticipations.ecrfValues.value.selectionValues.id;EQ, NE
 PROBAND_DB;proband.trialParticipations.ecrfValues.value.selectionValues.id;LONG;InputFieldSelectionSetValue;;getUniqueName;;completeEcrfFieldInputFieldSelectionSetValue;ctsms.InputFieldSelectionSetValue;;;proband.trialParticipations.ecrfValues.value.selectionValues.id;EQ, NE
-PROBAND_DB;proband.trialParticipations.ecrfValues.value.selectionValues.value;STRING;;;;;completeInputFieldSelectionSetValueValue;;;;proband.trialParticipations.ecrfValues.value.selectionValues.value;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+PROBAND_DB;proband.trialParticipations.ecrfValues.value.selectionValues.value;STRING;;;;;completeInputFieldSelectionSetValueValue;;;;proband.trialParticipations.ecrfValues.value.selectionValues.value;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 PROBAND_DB;proband.trialParticipations.ecrfValues.value.selectionValues;LONG;;;;;;;;;proband.trialParticipations.ecrfValues.value.selectionValues;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 PROBAND_DB;proband.trialParticipations.ecrfValues.value.fileValue.id;LONG;;;;;;;;;proband.trialParticipations.ecrfValues.value.fileValue.id;IS_NULL, IS_NOT_NULL
-PROBAND_DB;proband.trialParticipations.ecrfValues.value.fileValue.fileName;STRING;;;;;;;;;proband.trialParticipations.ecrfValues.value.fileValue.fileName;EQ, NE, LIKE, ILIKE
-PROBAND_DB;proband.trialParticipations.ecrfValues.value.fileValue.contentType.mimeType;STRING;;;;;;;;;proband.trialParticipations.ecrfValues.value.fileValue.contentType.mimeType;EQ, NE, LIKE, ILIKE
+PROBAND_DB;proband.trialParticipations.ecrfValues.value.fileValue.fileName;STRING;;;;;;;;;proband.trialParticipations.ecrfValues.value.fileValue.fileName;EQ, NE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+PROBAND_DB;proband.trialParticipations.ecrfValues.value.fileValue.contentType.mimeType;STRING;;;;;;;;;proband.trialParticipations.ecrfValues.value.fileValue.contentType.mimeType;EQ, NE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 PROBAND_DB;proband.trialParticipations.ecrfValues.value.fileValue.size;LONG;;;;;;;;;proband.trialParticipations.ecrfValues.value.fileValue.size;EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.trialParticipations.ecrfValues.value.fileValue.md5;STRING;;;;;;;;;proband.trialParticipations.ecrfValues.value.fileValue.md5;EQ, NE, ILIKE
 PROBAND_DB;proband.contactDetailValues.valueHash;STRING_HASH;;;;;;;;;proband.contactDetailValues.valueHash;EQ, NE
@@ -290,12 +290,12 @@ PROBAND_DB;proband.trialParticipations.lastStatus.realTimestamp;STRING;VariableP
 PROBAND_DB;proband.files;LONG;;;;;;;;;proband.files;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 PROBAND_DB;proband.files.fileNameHash;STRING_HASH;;;;;;;;;proband.files.fileNameHash;EQ, NE
 PROBAND_DB;proband.journalEntries;LONG;;;;;;;;;proband.journalEntries;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
-PROBAND_DB;proband.journalEntries.systemMessageCode;STRING;;;;;completeSystemMessageCode;;;;proband.journalEntries.systemMessageCode;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+PROBAND_DB;proband.journalEntries.systemMessageCode;STRING;;;;;completeSystemMessageCode;;;;proband.journalEntries.systemMessageCode;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 PROBAND_DB;proband.journalEntries.modifiedTimestamp;TIMESTAMP;;;;;;;;;proband.journalEntries.modifiedTimestamp;EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.journalEntries.modifiedTimestamp;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;proband.journalEntries.modifiedTimestampByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
 USER_DB;user.id;LONG;;;;;;;;;user.id;EQ, NE, TRUE
 USER_DB;user.department.id;LONG;Department;;getName;;completeDepartment;ctsms.Department;;;user.department.id;EQ, NE, IS_EQ_CONTEXT_USER_DEPARTMENT_ID
-USER_DB;user.name;STRING;;;;;;;;;user.name;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+USER_DB;user.name;STRING;;;;;;;;;user.name;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 USER_DB;user.locked;BOOLEAN;;;;;;;;;user.locked;EQ, NE
 USER_DB;user.lockedUntrusted;BOOLEAN;;;;;;;;;user.lockedUntrusted;EQ, NE
 USER_DB;user.parent.id;LONG;;;;;;;;USER_DB;user.parent.id;EQ, NE, IS_NULL
@@ -311,7 +311,7 @@ USER_DB;user.identity.category.id;LONG;StaffCategory;;;;;;getFilterStaffCategori
 USER_DB;user.authMethod;STRING;AuthenticationType;;;;;;getFilterAuthenticationTypes;;user.authMethod;EQ, NE
 MASS_MAIL_DB;massMail.id;LONG;;;;;;;;;massMail.id;EQ, NE, TRUE
 MASS_MAIL_DB;massMail.department.id;LONG;Department;;getName;;completeDepartment;ctsms.Department;;;massMail.department.id;EQ, NE, IS_EQ_CONTEXT_USER_DEPARTMENT_ID
-MASS_MAIL_DB;massMail.name;STRING;;;;;;;;;massMail.name;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+MASS_MAIL_DB;massMail.name;STRING;;;;;;;;;massMail.name;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 MASS_MAIL_DB;massMail.start;TIMESTAMP;;;;;;;;;massMail.start;EQ, NE, GT, GE, LT, LE
 MASS_MAIL_DB;massMail.start;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;massMail.start.startByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
 MASS_MAIL_DB;massMail.status.id;LONG;MassMailStatusType;;;;;;getFilterMassMailStatusTypes;;massMail.status.id;EQ, NE
@@ -319,13 +319,13 @@ MASS_MAIL_DB;massMail.type.id;LONG;MassMailType;;;;;;getFilterMassMailTypes;;mas
 MASS_MAIL_DB;massMail.trial.id;LONG;;;;;;;;TRIAL_DB;massMail.trial.id;EQ, NE
 MASS_MAIL_DB;massMail.probandListStates.id;LONG;;;;;;;getFilterProbandListStatusTypes;;massMail.probandListStates.id;EQ, NE
 MASS_MAIL_DB;massMail.visitScheduleItems.id;LONG;VisitScheduleItem;;getName;;completeVisitScheduleItem;ctsms.VisitScheduleItem;;;massMail.visitScheduleItems.id;EQ, NE
-MASS_MAIL_DB;massMail.fromAddress;STRING;;;;;;;;;massMail.fromAddress;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
-MASS_MAIL_DB;massMail.fromName;STRING;;;;;;;;;massMail.fromName;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+MASS_MAIL_DB;massMail.fromAddress;STRING;;;;;;;;;massMail.fromAddress;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+MASS_MAIL_DB;massMail.fromName;STRING;;;;;;;;;massMail.fromName;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 MASS_MAIL_DB;massMail.locale;STRING;;;;;;;getFilterLocales;;massMail.locale;EQ, NE
-MASS_MAIL_DB;massMail.textTemplate;STRING;;;;;;;;;massMail.textTemplate;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+MASS_MAIL_DB;massMail.textTemplate;STRING;;;;;;;;;massMail.textTemplate;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 MASS_MAIL_DB;massMail.probandTo;BOOLEAN;;;;;;;;;massMail.probandTo;EQ, NE
 MASS_MAIL_DB;massMail.physicianTo;BOOLEAN;;;;;;;;;massMail.physicianTo;EQ, NE
 MASS_MAIL_DB;massMail.useBeacon;BOOLEAN;;;;;;;;;massMail.useBeacon;EQ, NE
-MASS_MAIL_DB;massMail.phoneToEmailFormat;STRING;;;;;;;;;massMail.phoneToEmailFormat;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE
+MASS_MAIL_DB;massMail.phoneToEmailFormat;STRING;;;;;;;;;massMail.phoneToEmailFormat;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 MASS_MAIL_DB;massMail.recipients;LONG;;;;;;;;;massMail.recipients;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 MASS_MAIL_DB;massMail.recipients.proband.id;LONG;;;;;;;;PROBAND_DB;massMail.recipients.proband.id;EQ, NE
