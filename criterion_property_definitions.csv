@@ -1,4 +1,4 @@
-#module;property;value_type;entity;selection_set_service_method_name;get_name_method_name;get_value_method_name;complete_method_name;jsf_converter;filter_items_getter_name;picker;name_l10n_key;valid_restrictions
+#module;property;value_type;entity;selection_set_service_method_name;get_name_method_name;get_value_method_name;complete_method_name;jsf_converter;filter_items_getter_name;picker;name_l10n_key;valid_restrictions;arg1;arg2
 INVENTORY_DB;inventory.id;LONG;;;;;;;;;inventory.id;EQ, NE, TRUE
 INVENTORY_DB;inventory.department.id;LONG;Department;;getName;;completeDepartment;ctsms.Department;;;inventory.department.id;EQ, NE, IS_EQ_CONTEXT_USER_DEPARTMENT_ID
 INVENTORY_DB;inventory.category.id;LONG;InventoryCategory;;;;;;getFilterInventoryCategories;;inventory.category.id;EQ, NE
@@ -449,3 +449,6 @@ DEPARTMENT_DB;department.modifiedTimestamp;TIMESTAMP;;;;;;;;;department.modified
 DEPARTMENT_DB;department.modifiedTimestamp;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;department.modifiedTimestampByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
 DEPARTMENT_DB;department.modifiedUser.id;LONG;;;;;;;;USER_DB;department.modifiedUser.id;EQ, NE, IS_NULL, IS_NOT_NULL
 DEPARTMENT_DB;department.jobs.type.id;LONG;JobType;getDepartmentJobTypes;getName;getId;;;;;department.jobs.type.id;EQ, NE
+DEPARTMENT_DB;department.nameL10nKey;STRING;;;;;;;;;department.signupSettingsReference;MATCHING_SIGNUP_SETTINGS;(?n)^[ \t]*(trial_)?department:[ \t]*([''"]?){0}\2[ \t\r]*($|\x23)
+DEPARTMENT_DB;department.nameL10nKey;STRING;;;;;;;;;department.l10nTextReference;MATCHING_LOCALIZED_TEXTS;(?n)^[ \t]*{0}([ \t]*[=:]|[ \t\r]|$);DEPARTMENT_NAMES
+DEPARTMENT_DB;department.nameL10nKey;STRING;;;;;;;;;department.trialAliasFormatReference;MATCHING_TRIAL_ALIAS_FORMATS;(^|[,'}'[:space:]])[[:space:]]*{0}[[:space:]]*['{']|['{'][[:space:]]*0[[:space:]]*(['}']|,(?![[:space:]]*select))
