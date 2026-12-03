@@ -775,6 +775,7 @@ org.phoenixctms.ctsms.service.shared.InputFieldService.getInputFieldList;;;;;;;;
 org.phoenixctms.ctsms.service.shared.InputFieldService.getInputFieldL10nKeyLocales;;;;;;;;INPUT_FIELD_MASTER:INPUT_FIELD_VIEW
 org.phoenixctms.ctsms.service.shared.InputFieldService.getInputFieldL10nMissingKeys;;;;;;;;INPUT_FIELD_MASTER:INPUT_FIELD_VIEW
 org.phoenixctms.ctsms.service.shared.InputFieldService.getInputFieldL10nText;;;;;;;;INPUT_FIELD_MASTER:INPUT_FIELD_VIEW
+org.phoenixctms.ctsms.service.shared.InputFieldService.getInputFieldL10nPropertiesText;;;;;;;;INPUT_FIELD_MASTER:INPUT_FIELD_VIEW
 org.phoenixctms.ctsms.service.shared.InputFieldService.setInputFieldL10nText;;;;;;;;INPUT_FIELD_MASTER
 org.phoenixctms.ctsms.service.shared.InputFieldService.getInputFieldValueCount;;;;;;;;INPUT_FIELD_MASTER:INPUT_FIELD_VIEW
 org.phoenixctms.ctsms.service.shared.InputFieldService.getInquiryList;;;;;;;;INPUT_FIELD_MASTER:INPUT_FIELD_VIEW
@@ -834,6 +835,7 @@ org.phoenixctms.ctsms.service.shared.DepartmentService.getDepartmentCourseList;;
 org.phoenixctms.ctsms.service.shared.DepartmentService.getDepartmentInventoryList;;departmentId;;ANY_DEPARTMENT,USER_DEPARTMENT,IDENTITY_DEPARTMENT;;;;DEPARTMENT_ALL_DEPARTMENTS,DEPARTMENT_USER_DEPARTMENT,DEPARTMENT_IDENTITY_DEPARTMENT
 org.phoenixctms.ctsms.service.shared.DepartmentService.getDepartmentL10nMissingKeys;;;;;;departmentId;ANY_DEPARTMENT_ID,USER_DEPARTMENT_ID,IDENTITY_DEPARTMENT_ID;DEPARTMENT_ALL_DEPARTMENTS,DEPARTMENT_USER_DEPARTMENT,DEPARTMENT_IDENTITY_DEPARTMENT
 org.phoenixctms.ctsms.service.shared.DepartmentService.getDepartmentL10nText;;;;;;;;DEPARTMENT_ALL_DEPARTMENTS:DEPARTMENT_USER_DEPARTMENT:DEPARTMENT_IDENTITY_DEPARTMENT
+org.phoenixctms.ctsms.service.shared.DepartmentService.getDepartmentL10nPropertiesText;;;;;;;;DEPARTMENT_ALL_DEPARTMENTS:DEPARTMENT_USER_DEPARTMENT:DEPARTMENT_IDENTITY_DEPARTMENT
 org.phoenixctms.ctsms.service.shared.DepartmentService.getDepartmentList;;;;;;departmentId;ANY_DEPARTMENT_ID,USER_DEPARTMENT_ID,IDENTITY_DEPARTMENT_ID;DEPARTMENT_ALL_DEPARTMENTS,DEPARTMENT_USER_DEPARTMENT,DEPARTMENT_IDENTITY_DEPARTMENT
 org.phoenixctms.ctsms.service.shared.DepartmentService.getDepartmentMassMailList;;departmentId;;ANY_DEPARTMENT,USER_DEPARTMENT,IDENTITY_DEPARTMENT;;;;DEPARTMENT_ALL_DEPARTMENTS,DEPARTMENT_USER_DEPARTMENT,DEPARTMENT_IDENTITY_DEPARTMENT
 org.phoenixctms.ctsms.service.shared.DepartmentService.getDepartmentNameL10nKeyUsages;;departmentId;;ANY_DEPARTMENT,USER_DEPARTMENT,IDENTITY_DEPARTMENT;;;;DEPARTMENT_ALL_DEPARTMENTS,DEPARTMENT_USER_DEPARTMENT,DEPARTMENT_IDENTITY_DEPARTMENT
