@@ -848,6 +848,12 @@ org.phoenixctms.ctsms.service.shared.DepartmentService.setDepartmentL10nText;;;;
 org.phoenixctms.ctsms.service.shared.DepartmentService.getTrustedHostsText;all_trusted_hosts;;;;;;;DEPARTMENT_ALL_DEPARTMENTS
 org.phoenixctms.ctsms.service.shared.DepartmentService.getTrustedHostsPropertiesText;all_trusted_hosts;;;;;;;DEPARTMENT_ALL_DEPARTMENTS
 org.phoenixctms.ctsms.service.shared.DepartmentService.setTrustedHostsText;all_trusted_hosts;;;;;;;DEPARTMENT_ALL_DEPARTMENTS
+org.phoenixctms.ctsms.service.shared.DepartmentService.getSignupInstances;all_trusted_hosts;;;;;;;DEPARTMENT_ALL_DEPARTMENTS
+org.phoenixctms.ctsms.service.shared.DepartmentService.getSignupInstance;all_trusted_hosts;;;;;;;DEPARTMENT_ALL_DEPARTMENTS
+org.phoenixctms.ctsms.service.shared.DepartmentService.getSignupInstanceByName;all_trusted_hosts;;;;;;;DEPARTMENT_ALL_DEPARTMENTS:PROBAND_SIGNUP
+org.phoenixctms.ctsms.service.shared.DepartmentService.addSignupInstance;all_trusted_hosts;;;;;;;DEPARTMENT_ALL_DEPARTMENTS
+org.phoenixctms.ctsms.service.shared.DepartmentService.updateSignupInstance;all_trusted_hosts;;;;;;;DEPARTMENT_ALL_DEPARTMENTS
+org.phoenixctms.ctsms.service.shared.DepartmentService.deleteSignupInstance;all_trusted_hosts;;;;;;;DEPARTMENT_ALL_DEPARTMENTS
 org.phoenixctms.ctsms.service.shared.DepartmentService.updateDepartment;all_trusted_hosts;modifiedDepartment.getId;;ANY_DEPARTMENT,USER_DEPARTMENT,IDENTITY_DEPARTMENT;;;;DEPARTMENT_ALL_DEPARTMENTS,DEPARTMENT_USER_DEPARTMENT,DEPARTMENT_IDENTITY_DEPARTMENT
 ;;;;;;;;
 org.phoenixctms.ctsms.service.shared.FileService.addFile;;newFile.getInventoryId;;NOT_NULL,INVENTORY_USER_DEPARTMENT,INVENTORY_IDENTITY_DEPARTMENT,INVENTORY_IDENTITY_OWNER;org.phoenixctms.ctsms.service.shared.FileService.addFile:newFile;;;INVENTORY_DETAIL_ALL_DEPARTMENTS:INVENTORY_MASTER_ALL_DEPARTMENTS,INVENTORY_DETAIL_USER_DEPARTMENT:INVENTORY_MASTER_USER_DEPARTMENT,INVENTORY_DETAIL_IDENTITY_DEPARTMENT:INVENTORY_MASTER_IDENTITY_DEPARTMENT
