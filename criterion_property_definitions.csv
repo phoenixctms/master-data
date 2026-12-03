@@ -442,3 +442,10 @@ MASS_MAIL_DB;massMail.modifiedTimestamp;TIMESTAMP;;;;;;;;;massMail.modifiedTimes
 MASS_MAIL_DB;massMail.modifiedTimestamp;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;massMail.modifiedTimestampByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
 MASS_MAIL_DB;massMail.modifiedUser.id;LONG;;;;;;;;USER_DB;massMail.modifiedUser.id;EQ, NE
 MASS_MAIL_DB;massMail.deferredDeleteReason;STRING;;;;;;;;;massMail.deferredDeleteReason;IS_NULL, IS_NOT_NULL, EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+DEPARTMENT_DB;department.id;LONG;;;;;;;;;department.id;EQ, NE, TRUE, IS_EQ_CONTEXT_USER_DEPARTMENT_ID
+DEPARTMENT_DB;department.nameL10nKey;STRING;;;;;;;;;department.nameL10nKey;EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
+DEPARTMENT_DB;department.visible;BOOLEAN;;;;;;;;;department.visible;EQ, NE
+DEPARTMENT_DB;department.modifiedTimestamp;TIMESTAMP;;;;;;;;;department.modifiedTimestamp;EQ, NE, GT, GE, LT, LE
+DEPARTMENT_DB;department.modifiedTimestamp;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;department.modifiedTimestampByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
+DEPARTMENT_DB;department.modifiedUser.id;LONG;;;;;;;;USER_DB;department.modifiedUser.id;EQ, NE, IS_NULL, IS_NOT_NULL
+DEPARTMENT_DB;department.jobs.type.id;LONG;JobType;getDepartmentJobTypes;getName;getId;;;;;department.jobs.type.id;EQ, NE
