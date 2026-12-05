@@ -1,238 +1,238 @@
 #http://www.zoll.de/....
-Andorra;AD
-Vereinigte Arabische Emirate;AE
-Afghanistan;AF
-Antigua und Barbuda;AG
-Anguilla;AI
-Albanien;AL
-Armenien;AM
-Niederländische Antillen;AN
-Angola;AO
-Antarktis;AQ
-Argentinien;AR
-Amerikanisch-Samoa;AS
-Österreich;AT
-Australien;AU
-Aruba;AW
-Aserbaidschan;AZ
-Bosnien und Herzogowina;BA
-Barbados;BB
-Bangladesch;BD
-Belgien;BE
-Burkina Faso;BF
-Bulgarien;BG
-Bahrain;BH
-Burundi;BI
-Benin;BJ
-Bermuda;BM
-Brunei Darussalam;BN
-Bolivien;BO
-Brasilien;BR
-Bahamas;BS
-Bhutan;BT
-Bouvetinsel;BV
-Botsuana;BW
-Belarus;BY
-Belize;BZ
-Kanada;CA
-Kokosinseln;CC
-Demokratische Republik Kongo;CD
-Zentralafrikanische Republik;CF
-Republik Kongo;CG
-Schweiz;CH
-Cote d'Ivoire;CI
-Cookinseln;CK
-Chile;CL
-Kamerun;CM
-Volksrepublik China;CN
-Kolumbien;CO
-Costa Rica;CR
-Kuba;CU
-Kap Verde;CV
-Weihnachtsinsel;CX
-Zypern;CY
-Tschechische Republik;CZ
-Deutschland;DE
-Dschibuti;DJ
-Dänemark;DK
-Dominica;DM
-Dominikanische Republik;DO
-Algerien;DZ
-Ecuador;EC
-Estland;EE
-Ägypten;EG
-Eritrea;ER
-Spanien;ES
-Äthiopien;ET
-Europäische Gemeinschaft;EU
-Finnland;FI
-Fidschi;FJ
-Falklandinseln;FK
-Föderierte Staaten von Mikronesien;FM
-Färöer;FO
-Frankreich;FR
-Gabun;GA
-Vereinigtes Königreich;GB
-Grenada;GD
-Georgien;GE
-Ghana;GH
-Gibraltar;GI
-Grönland;GL
-Gambia;GM
-Guinea;GN
-Äquatorialguinea;GQ
-Griechenland;GR
-Südgeorgien und die Südlichen Sandwichinseln;GS
-Guatemala;GT
-Guam;GU
-Guinea-Bissau;GW
-Guyana;GY
-Hongkong;HK
-Heard und die McDonaldinseln;HM
-Honduras;HN
-Kroatien;HR
-Haiti;HT
-Ungarn;HU
-Indonesien;ID
-Irland;IE
-Israel;IL
-Indien;IN
-Britisches Territorium im Indischen Ozean;IO
-Irak;IQ
-Islamische Republik Iran;IR
-Island;IS
-Italien;IT
-Jamaika;JM
-Jordanien;JO
-Japan;JP
-Kenia;KE
-Kirgisistan;KG
-Kambodscha;KH
-Kiribati;KI
-Komoren;KM
-St. Kitts und Nevis;KN
-Demokratische Volksrepublik Korea;KP
-Republik Korea;KR
-Kuwait;KW
-Kaimaninseln;KY
-Kasachstan;KZ
-Demokratische Volksrepublik Laos;LA
-Libanon;LB
-St. Lucia;LC
-Liechtenstein;LI
-Sri Lanka;LK
-Liberia;LR
-Lesotho;LS
-Litauen;LT
-Luxemburg;LU
-Lettland;LV
-Libysch-Arabische Dschamahirija;LY
-Marokko;MA
-Repubik Moldau;MD
-Montenegro;ME
-Madagaskar;MG
-Marshallinseln;MH
-Ehemalige Jugoslawische Republik Mazedonien;MK
-Mali;ML
-Myanmar;MM
-Mongolei;MN
-Macau;MO
-Nördliche Marianen;MP
-Mauretanien;MR
-Montserrat;MS
-Malta;MT
-Mauritius;MU
-Malediven;MV
-Malawi;MW
-Mexiko;MX
-Malaysia;MY
-Mosambik;MZ
-Namibia;NA
-Neukaledonien;NC
-Niger;NE
-Norfolkinseln;NF
-Nigeria;NG
-Nicaragua;NI
-Niederlande;NL
-Norwegen;NO
-Nepal;NP
-Nauru;NR
-Niueinsel;NU
-Neuseeland;NZ
-Oman;OM
-Panama;PA
-Peru;PE
-Französisch-Polynesien;PF
-Papua-Neuguinea;PG
-Philippinen;PH
-Pakistan;PK
-Polen;PL
-St. Pierre und Miquelon;PM
-Pitcairn;PN
-Besetzte palästinensische Gebiete;PS
-Portugal;PT
-Palau;PW
-Paraguay;PY
-Katar;QA
-Nicht ermittelte Länder und Gebiete;QU
-Rumänien;RO
-Russische Förderation;RU
-Ruanda;RW
-Saudi-Arabien;SA
-Salomonen;SB
-Seychellen;SC
-Sudan;SD
-Schweden;SE
-Singapur;SG
-St. Helena;SH
-Slowenien;SI
-Slowakei;SK
-Sierra Leone;SL
-San Marino;SM
-Senegal;SN
-Somalia;SO
-Suriname;SR
-Sao Tomé und Principe;ST
-El Salvador;SV
-Arabische Republik Syrien;SY
-Swasiland;SZ
-Turks- und Caicosinseln;TC
-Tschad;TD
-Französische Südgebiete;TF
-Togo;TG
-Thailand;TH
-Tadschikistan;TJ
-Tokelauinseln;TK
-Timor-Leste;TL
-Turkmenistan;TM
-Tunesien;TN
-Tonga;TO
-Türkei;TR
-Trinidad und Tobago;TT
-Tuvalu;TV
-Taiwan;TW
-Vereinigte Republik Tansania;TZ
-Ukraine;UA
-Uganda;UG
-Kleinere amerikanische Überseeinseln;UM
-Vereinigte Staaten;US
-Uruguay;UY
-Usbekistan;UZ
-Vatikanstadt;VA
-St. Vincent und die Grenadinen;VC
-Venezuela;VE
-Britische Jungferninseln;VG
-Amerikanische Jungferninsel;VI
-Vietnam;VN
-Vanuatu;VU
-Wallis und Futuna;WF
-Samoa;WS
-Ceuta;XC
-Kosovo;XK
-Melilla;XL
-Serbien;XS
-Jemen;YE
-Mayotte;YT
-Südafrika;ZA
-Sambia;ZM
-Simbabwe;ZW
+ANDORRA;AD
+UNITED ARAB EMIRATES;AE
+AFGHANISTAN;AF
+ANTIGUA AND BARBUDA;AG
+ANGUILLA;AI
+ALBANIA;AL
+ARMENIA;AM
+NETHERLANDS ANTILLES;AN
+ANGOLA;AO
+ANTARCTICA;AQ
+ARGENTINA;AR
+AMERICAN SAMOA;AS
+AUSTRIA;AT
+AUSTRALIA;AU
+ARUBA;AW
+AZERBAIJAN;AZ
+BOSNIA AND HERZEGOVINA;BA
+BARBADOS;BB
+BANGLADESH;BD
+BELGIUM;BE
+BURKINA FASO;BF
+BULGARIA;BG
+BAHRAIN;BH
+BURUNDI;BI
+BENIN;BJ
+BERMUDA;BM
+BRUNEI;BN
+BOLIVIA;BO
+BRAZIL;BR
+BAHAMAS;BS
+BHUTAN;BT
+BOUVET ISLAND;BV
+BOTSWANA;BW
+BELARUS;BY
+BELIZE;BZ
+CANADA;CA
+COCOS (KEELING) ISLANDS;CC
+DEMOCRATIC REPUBLIC OF THE CONGO;CD
+CENTRAL AFRICAN REPUBLIC;CF
+CONGO;CG
+SWITZERLAND;CH
+COTE D'IVOIRE;CI
+COOK ISLANDS;CK
+CHILE;CL
+CAMEROON;CM
+CHINA;CN
+COLOMBIA;CO
+COSTA RICA;CR
+CUBA;CU
+CAPE VERDE;CV
+CHRISTMAS ISLAND;CX
+CYPRUS;CY
+CZECHIA;CZ
+GERMANY;DE
+DJIBOUTI;DJ
+DENMARK;DK
+DOMINICA;DM
+DOMINICAN REPUBLIC;DO
+ALGERIA;DZ
+ECUADOR;EC
+ESTONIA;EE
+EGYPT;EG
+ERITREA;ER
+SPAIN;ES
+ETHIOPIA;ET
+EUROPEAN UNION;EU
+FINLAND;FI
+FIJI;FJ
+FALKLAND ISLANDS;FK
+MICRONESIA;FM
+FAROE ISLANDS;FO
+FRANCE;FR
+GABON;GA
+UNITED KINGDOM;GB
+GRENADA;GD
+GEORGIA;GE
+GHANA;GH
+GIBRALTAR;GI
+GREENLAND;GL
+GAMBIA;GM
+GUINEA;GN
+EQUATORIAL GUINEA;GQ
+GREECE;GR
+SOUTH GEORGIA AND SOUTH SANDWICH ISLANDS;GS
+GUATEMALA;GT
+GUAM;GU
+GUINEA-BISSAU;GW
+GUYANA;GY
+HONG KONG;HK
+HEARD AND MCDONALD ISLANDS;HM
+HONDURAS;HN
+CROATIA;HR
+HAITI;HT
+HUNGARY;HU
+INDONESIA;ID
+IRELAND;IE
+ISRAEL;IL
+INDIA;IN
+BRITISH INDIAN OCEAN TERRITORY;IO
+IRAQ;IQ
+IRAN;IR
+ICELAND;IS
+ITALY;IT
+JAMAICA;JM
+JORDAN;JO
+JAPAN;JP
+KENYA;KE
+KYRGYZSTAN;KG
+CAMBODIA;KH
+KIRIBATI;KI
+COMOROS;KM
+SAINT KITTS AND NEVIS;KN
+NORTH KOREA;KP
+SOUTH KOREA;KR
+KUWAIT;KW
+CAYMAN ISLANDS;KY
+KAZAKHSTAN;KZ
+LAOS;LA
+LEBANON;LB
+SAINT LUCIA;LC
+LIECHTENSTEIN;LI
+SRI LANKA;LK
+LIBERIA;LR
+LESOTHO;LS
+LITHUANIA;LT
+LUXEMBOURG;LU
+LATVIA;LV
+LIBYA;LY
+MOROCCO;MA
+MOLDOVA;MD
+MONTENEGRO;ME
+MADAGASCAR;MG
+MARSHALL ISLANDS;MH
+NORTH MACEDONIA;MK
+MALI;ML
+MYANMAR;MM
+MONGOLIA;MN
+MACAO;MO
+NORTHERN MARIANA ISLANDS;MP
+MAURITANIA;MR
+MONTSERRAT;MS
+MALTA;MT
+MAURITIUS;MU
+MALDIVES;MV
+MALAWI;MW
+MEXICO;MX
+MALAYSIA;MY
+MOZAMBIQUE;MZ
+NAMIBIA;NA
+NEW CALEDONIA;NC
+NIGER;NE
+NORFOLK ISLAND;NF
+NIGERIA;NG
+NICARAGUA;NI
+NETHERLANDS;NL
+NORWAY;NO
+NEPAL;NP
+NAURU;NR
+NIUE;NU
+NEW ZEALAND;NZ
+OMAN;OM
+PANAMA;PA
+PERU;PE
+FRENCH POLYNESIA;PF
+PAPUA NEW GUINEA;PG
+PHILIPPINES;PH
+PAKISTAN;PK
+POLAND;PL
+SAINT PIERRE AND MIQUELON;PM
+PITCAIRN ISLANDS;PN
+PALESTINE;PS
+PORTUGAL;PT
+PALAU;PW
+PARAGUAY;PY
+QATAR;QA
+COUNTRIES AND TERRITORIES NOT SPECIFIED;QU
+ROMANIA;RO
+RUSSIA;RU
+RWANDA;RW
+SAUDI ARABIA;SA
+SOLOMON ISLANDS;SB
+SEYCHELLES;SC
+SUDAN;SD
+SWEDEN;SE
+SINGAPORE;SG
+SAINT HELENA;SH
+SLOVENIA;SI
+SLOVAKIA;SK
+SIERRA LEONE;SL
+SAN MARINO;SM
+SENEGAL;SN
+SOMALIA;SO
+SURINAME;SR
+SAO TOME AND PRINCIPE;ST
+EL SALVADOR;SV
+SYRIA;SY
+ESWATINI;SZ
+TURKS AND CAICOS ISLANDS;TC
+CHAD;TD
+FRENCH SOUTHERN TERRITORIES;TF
+TOGO;TG
+THAILAND;TH
+TAJIKISTAN;TJ
+TOKELAU;TK
+TIMOR-LESTE;TL
+TURKMENISTAN;TM
+TUNISIA;TN
+TONGA;TO
+TURKIYE;TR
+TRINIDAD AND TOBAGO;TT
+TUVALU;TV
+TAIWAN;TW
+TANZANIA;TZ
+UKRAINE;UA
+UGANDA;UG
+UNITED STATES MINOR OUTLYING ISLANDS;UM
+UNITED STATES;US
+URUGUAY;UY
+UZBEKISTAN;UZ
+VATICAN CITY;VA
+SAINT VINCENT AND THE GRENADINES;VC
+VENEZUELA;VE
+BRITISH VIRGIN ISLANDS;VG
+U.S. VIRGIN ISLANDS;VI
+VIETNAM;VN
+VANUATU;VU
+WALLIS AND FUTUNA;WF
+SAMOA;WS
+CEUTA;XC
+KOSOVO;XK
+MELILLA;XL
+SERBIA;XS
+YEMEN;YE
+MAYOTTE;YT
+SOUTH AFRICA;ZA
+ZAMBIA;ZM
+ZIMBABWE;ZW
