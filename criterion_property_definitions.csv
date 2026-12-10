@@ -377,6 +377,7 @@ USER_DB;user.permissionProfiles.modifiedTimestamp;STRING;VariablePeriod;;;;;;get
 USER_DB;user.identity.id;LONG;;;;;;;;STAFF_DB;user.identity.id;EQ, NE, IS_NULL, IS_NOT_NULL
 USER_DB;user.identity.category.id;LONG;StaffCategory;;;;;;getFilterStaffCategories;;user.identity.category.id;EQ, NE
 USER_DB;user.authMethod;STRING;AuthenticationType;;;;;;getFilterAuthenticationTypes;;user.authMethod;EQ, NE
+USER_DB;user.authProvider;STRING;;;;;;;getFilterAuthProviders;;user.authProvider;EQ, NE, IS_NULL, IS_NOT_NULL
 USER_DB;user.modifiedTimestamp;TIMESTAMP;;;;;;;;;user.modifiedTimestamp;EQ, NE, GT, GE, LT, LE
 USER_DB;user.modifiedTimestamp;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;user.modifiedTimestampByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
 USER_DB;user.modifiedUser.id;LONG;;;;;;;;USER_DB;user.modifiedUser.id;EQ, NE, IS_NULL, IS_NOT_NULL
