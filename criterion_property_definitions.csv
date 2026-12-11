@@ -259,6 +259,7 @@ PROBAND_DB;proband.inquiryValues.inquiry.id;LONG;Inquiry;;getUniqueName;;complet
 PROBAND_DB;proband.inquiryValues.inquiry.field.id;LONG;InputField;;getName;;completeInquiryInputField;ctsms.InputField;;;proband.inquiryValues.inquiry.field.id;EQ, NE
 PROBAND_DB;proband.inquiryValues;LONG;;;;;;;;;proband.inquiryValues;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 PROBAND_DB;proband.inquiryValues.inquiry.trial.id;LONG;;;;;;;;TRIAL_DB;proband.inquiryValues.inquiry.trial.id;EQ, NE
+PROBAND_DB;proband.inquiryValues.visit.id;LONG;Visit;;getUniqueName;;completeTrialVisit;ctsms.Visit;;;proband.inquiryValues.visit.id;EQ, NE, IS_NULL, IS_NOT_NULL
 PROBAND_DB;proband.inquiryValues.modifiedTimestamp;TIMESTAMP;;;;;;;;;proband.inquiryValues.modifiedTimestamp;EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.inquiryValues.modifiedTimestamp;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;proband.inquiryValues.modifiedTimestampByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
 PROBAND_DB;proband.inquiryValues.modifiedUser.id;LONG;;;;;;;;USER_DB;proband.inquiryValues.modifiedUser.id;EQ, NE
@@ -316,6 +317,7 @@ PROBAND_DB;proband.tagValues;LONG;;;;;;;;;proband.tagValues;IS_EMPTY, IS_NOT_EMP
 PROBAND_DB;proband.trialParticipations.ecrfValues.ecrfField.id;LONG;ECRFField;;getUniqueName;;completeEcrfField;ctsms.EcrfField;;;proband.trialParticipations.ecrfValues.ecrfField.id;EQ, NE
 #PROBAND_DB;proband.trialParticipations.ecrfValues.ecrfField.field.id;LONG;InputField;getAllEcrfFieldInputFields;getName;getId;;;;;proband.trialParticipations.ecrfValues.ecrfField.field.id;EQ, NE
 PROBAND_DB;proband.trialParticipations.ecrfValues.ecrfField.field.id;LONG;InputField;;getName;;completeEcrfFieldInputField;ctsms.InputField;;;proband.trialParticipations.ecrfValues.ecrfField.field.id;EQ, NE
+PROBAND_DB;proband.trialParticipations.ecrfValues.visit.id;LONG;Visit;;getUniqueName;;completeTrialVisit;ctsms.Visit;;;proband.trialParticipations.ecrfValues.visit.id;EQ, NE, IS_NULL, IS_NOT_NULL
 PROBAND_DB;proband.trialParticipations.ecrfValues;LONG;;;;;;;;;proband.trialParticipations.ecrfValues;IS_EMPTY, IS_NOT_EMPTY, SIZE_EQ, SIZE_NE, SIZE_GT, SIZE_GE, SIZE_LT, SIZE_LE
 #PROBAND_DB;proband.trialParticipations.trial.id;LONG;;;;;;;;TRIAL_DB;proband.trialParticipations.trial.id;EQ, NE
 PROBAND_DB;proband.trialParticipations.ecrfValues.modifiedTimestamp;TIMESTAMP;;;;;;;;;proband.trialParticipations.ecrfValues.modifiedTimestamp;EQ, NE, GT, GE, LT, LE
@@ -346,6 +348,7 @@ PROBAND_DB;proband.contactDetailValues;LONG;;;;;;;;;proband.contactDetailValues;
 PROBAND_DB;proband.contactDetailValues.na;BOOLEAN;;;;;;;;;proband.contactDetailValues.na;EQ, NE
 PROBAND_DB;proband.massMailReceipts.massMail.id;LONG;;;;;;;;MASS_MAIL_DB;proband.massMailReceipts.massMail.id;EQ, NE
 PROBAND_DB;proband.trialParticipations.trial.id;LONG;;;;;;;;TRIAL_DB;proband.trialParticipations.trial.id;EQ, NE
+PROBAND_DB;proband.trialParticipations.group.id;LONG;ProbandGroup;;getUniqueName;;completeTrialProbandGroup;ctsms.ProbandGroup;;;proband.trialParticipations.group.id;EQ, NE, IS_NULL, IS_NOT_NULL
 PROBAND_DB;proband.trialParticipations.lastStatus.status.id;LONG;;;;;;;getFilterProbandListStatusTypes;;proband.trialParticipations.lastStatus.status.id;EQ, NE
 PROBAND_DB;proband.trialParticipations.lastStatus.realTimestamp;TIMESTAMP;;;;;;;;;proband.trialParticipations.lastStatus.realTimestamp;EQ, NE, GT, GE, LT, LE
 PROBAND_DB;proband.trialParticipations.lastStatus.realTimestamp;STRING;VariablePeriod;;;;;;getFilterVariablePeriodsWoExplicit;;proband.trialParticipations.lastStatus.realTimestampByPeriod;IS_EQ_NOW, IS_NE_NOW, IS_GT_NOW, IS_GE_NOW, IS_LT_NOW, IS_LE_NOW, IS_GT_NOW_PLUS_PERIOD, IS_GE_NOW_PLUS_PERIOD, IS_EQ_NOW_PLUS_PERIOD, IS_NE_NOW_PLUS_PERIOD, IS_LT_NOW_PLUS_PERIOD, IS_LE_NOW_PLUS_PERIOD, IS_GT_NOW_MINUS_PERIOD, IS_GE_NOW_MINUS_PERIOD, IS_EQ_NOW_MINUS_PERIOD, IS_NE_NOW_MINUS_PERIOD, IS_LT_NOW_MINUS_PERIOD, IS_LE_NOW_MINUS_PERIOD
