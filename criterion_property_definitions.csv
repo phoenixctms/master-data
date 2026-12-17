@@ -425,7 +425,7 @@ MASS_MAIL_DB;massMail.replyToAddress;STRING;;;;;;;;;massMail.replyToAddress;EQ, 
 MASS_MAIL_DB;massMail.otherTo;STRING;;;;;;;;;massMail.otherTo;IS_NULL, IS_NOT_NULL, EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, NOT_LIKE, NOT_ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 MASS_MAIL_DB;massMail.cc;STRING;;;;;;;;;massMail.cc;IS_NULL, IS_NOT_NULL, EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, NOT_LIKE, NOT_ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
 MASS_MAIL_DB;massMail.bcc;STRING;;;;;;;;;massMail.bcc;IS_NULL, IS_NOT_NULL, EQ, NE, GT, GE, LT, LE, LIKE, ILIKE, NOT_LIKE, NOT_ILIKE, LENGTH_EQ, LENGTH_NE, LENGTH_GT, LENGTH_GE, LENGTH_LT, LENGTH_LE
-MASS_MAIL_DB;massMail.ecrfs.id;LONG;ECRF;;getName;;completeEcrf;ctsms.Ecrf;;;massMail.ecrfs.id;EQ, NE
+MASS_MAIL_DB;massMail.ecrfs.id;LONG;ECRF;;getUniqueName;;completeEcrf;ctsms.Ecrf;;;massMail.ecrfs.id;EQ, NE
 MASS_MAIL_DB;massMail.ecrfStates.id;LONG;;;;;;;getFilterEcrfStatusTypes;;massMail.ecrfStates.id;EQ, NE
 MASS_MAIL_DB;massMail.recipients.sent;BOOLEAN;;;;;;;;;massMail.recipients.sent;EQ, NE
 MASS_MAIL_DB;massMail.recipients.cancelled;BOOLEAN;;;;;;;;;massMail.recipients.cancelled;EQ, NE
