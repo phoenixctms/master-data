@@ -456,3 +456,4 @@ DEPARTMENT_DB;department.jobs.type.id;LONG;JobType;getDepartmentJobTypes;getName
 DEPARTMENT_DB;department.nameL10nKey;STRING;;;;;;;;;department.signupSettingsReference;MATCHING_SIGNUP_SETTINGS;(?n)^[ \t]*(trial_)?department:[ \t]*([''"]?){0}\2[ \t\r]*($|\x23)
 DEPARTMENT_DB;department.nameL10nKey;STRING;;;;;;;;;department.l10nTextReference;MATCHING_LOCALIZED_TEXTS;(?n)^[ \t]*{0}([ \t]*[=:]|[ \t\r]|$);DEPARTMENT_NAMES
 DEPARTMENT_DB;department.nameL10nKey;STRING;;;;;;;;;department.trialAliasFormatReference;MATCHING_TRIAL_ALIAS_FORMATS;(^|[,'}'[:space:]])[[:space:]]*{0}[[:space:]]*['{']|['{'][[:space:]]*0[[:space:]]*(['}']|,(?![[:space:]]*select))
+DEPARTMENT_DB;department.jobCount;LONG;;;;;;;;;department.jobCount;EQ, NE, GT, GE, LT, LE
