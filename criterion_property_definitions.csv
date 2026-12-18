@@ -457,11 +457,3 @@ DEPARTMENT_DB;department.nameL10nKey;STRING;;;;;;;;;department.signupSettingsRef
 DEPARTMENT_DB;department.nameL10nKey;STRING;;;;;;;;;department.l10nTextReference;MATCHING_LOCALIZED_TEXTS;(?n)^[ \t]*{0}([ \t]*[=:]|[ \t\r]|$);DEPARTMENT_NAMES
 DEPARTMENT_DB;department.nameL10nKey;STRING;;;;;;;;;department.trialAliasFormatReference;MATCHING_TRIAL_ALIAS_FORMATS;(^|[,'}'[:space:]])[[:space:]]*{0}[[:space:]]*['{']|['{'][[:space:]]*0[[:space:]]*(['}']|,(?![[:space:]]*select))
 DEPARTMENT_DB;department.jobCount;LONG;;;;;;;;;department.jobCount;EQ, NE, GT, GE, LT, LE
-DEPARTMENT_DB;department.sendMassMailsJob;BOOLEAN;;;;;;;;;department.sendMassMailsJob;EQ, NE
-DEPARTMENT_DB;department.prepareMassMailRecipientsJob;BOOLEAN;;;;;;;;;department.prepareMassMailRecipientsJob;EQ, NE
-DEPARTMENT_DB;department.prepareNotificationsJob;BOOLEAN;;;;;;;;;department.prepareNotificationsJob;EQ, NE
-DEPARTMENT_DB;department.sendNotificationsJob;BOOLEAN;;;;;;;;;department.sendNotificationsJob;EQ, NE
-DEPARTMENT_DB;department.removeProbandsJob;BOOLEAN;;;;;;;;;department.removeProbandsJob;EQ, NE
-DEPARTMENT_DB;department.performDeferredDeleteAllJob;BOOLEAN;;;;;;;;;department.performDeferredDeleteAllJob;EQ, NE
-DEPARTMENT_DB;department.detectDuplicateProbandsJob;BOOLEAN;;;;;;;;;department.detectDuplicateProbandsJob;EQ, NE
-DEPARTMENT_DB;department.validateAllPendingEcrfsJob;BOOLEAN;;;;;;;;;department.validateAllPendingEcrfsJob;EQ, NE
