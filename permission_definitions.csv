@@ -885,6 +885,10 @@ org.phoenixctms.ctsms.service.shared.DepartmentService.setDepartmentL10nText;;;;
 org.phoenixctms.ctsms.service.shared.DepartmentService.getTrustedHostsText;all_trusted_hosts;;;;;;;DEPARTMENT_ALL_DEPARTMENTS
 org.phoenixctms.ctsms.service.shared.DepartmentService.getTrustedHostsPropertiesText;all_trusted_hosts;;;;;;;DEPARTMENT_ALL_DEPARTMENTS
 org.phoenixctms.ctsms.service.shared.DepartmentService.setTrustedHostsText;all_trusted_hosts;;;;;;;DEPARTMENT_ALL_DEPARTMENTS
+org.phoenixctms.ctsms.service.shared.DepartmentService.getDepartmentSettingsBundles;;;;;;;;DEPARTMENT_ALL_DEPARTMENTS:DEPARTMENT_USER_DEPARTMENT:DEPARTMENT_IDENTITY_DEPARTMENT
+org.phoenixctms.ctsms.service.shared.DepartmentService.getDepartmentSettingsText;;departmentId;;ANY_DEPARTMENT,USER_DEPARTMENT,IDENTITY_DEPARTMENT;;;;DEPARTMENT_ALL_DEPARTMENTS,DEPARTMENT_USER_DEPARTMENT,DEPARTMENT_IDENTITY_DEPARTMENT
+org.phoenixctms.ctsms.service.shared.DepartmentService.getDepartmentSettingsPropertiesText;;;;;;;;DEPARTMENT_ALL_DEPARTMENTS:DEPARTMENT_USER_DEPARTMENT:DEPARTMENT_IDENTITY_DEPARTMENT
+org.phoenixctms.ctsms.service.shared.DepartmentService.setDepartmentSettingsText;all_trusted_hosts;settingsText.getDepartmentId;;ANY_DEPARTMENT,USER_DEPARTMENT,IDENTITY_DEPARTMENT;;;;DEPARTMENT_ALL_DEPARTMENTS,DEPARTMENT_USER_DEPARTMENT,DEPARTMENT_IDENTITY_DEPARTMENT
 org.phoenixctms.ctsms.service.shared.DepartmentService.getSignupInstances;all_trusted_hosts;;;;;;;DEPARTMENT_ALL_DEPARTMENTS
 org.phoenixctms.ctsms.service.shared.DepartmentService.getSignupInstance;all_trusted_hosts;;;;;;;DEPARTMENT_ALL_DEPARTMENTS
 org.phoenixctms.ctsms.service.shared.DepartmentService.getSignupInstanceByName;all_trusted_hosts;;;;;;;DEPARTMENT_ALL_DEPARTMENTS:PROBAND_SIGNUP
